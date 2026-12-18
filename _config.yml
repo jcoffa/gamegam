@@ -1,0 +1,22 @@
+# Setup
+title:            "Guava's Glorious Game Gam"
+tagline:          'A Guava-flavoured game jam'
+description:      'A Game Jam for friends with jobs and social lives'
+url:              https://jcoffa.github.io
+baseurl:          '/gamegam'
+paginate:         5
+
+# About and contact
+author:
+  name:           'Joseph Coffa'
+  url:            https://github.com/jcoffa
+github:
+  repo:           'https://github.com/jcoffa/gamegam'
+
+# Gems
+plugins:
+  - jekyll-paginate
+  - jekyll-gist
+
+# Custom vars
+version:          0.1.0
