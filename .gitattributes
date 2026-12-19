@@ -1,0 +1,11 @@
+# By default, let git handle every file in whatever way it thinks is best.
+*       text=auto
+
+# Ensure that Jekyll's "excerpt" / "excerpt_separator" behaviour works consistently on all platforms.
+#   - https://jekyllrb.com/docs/posts/#post-excerpts
+#   - https://jekyllrb.com/docs/configuration/default/
+# Excerpts are delimited by "\n\n" by default, so excerpts will appear to not work
+# for any post written on Windows (where 2 newlines would be "\r\n\r\n"). Ask me how I know!
+*.md    text    eol=lf
+*.html  text    eol=lf
+
