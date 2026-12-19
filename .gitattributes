@@ -9,3 +9,9 @@
 *.md    text    eol=lf
 *.html  text    eol=lf
 
+# Binary files need no conversion.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.ico   binary
+
