@@ -15,19 +15,19 @@ The site is built with [Hyde](https://github.com/poole/hyde) (v3 branch) and [Gi
 
 On Arch Linux:
 
-```
+```bash
 sudo pacman -S ruby rubygems ruby-bundler base-devel
 ```
 
 On Ubuntu:
 
-```
+```bash
 sudo apt install ruby-full ruby-bundler build-essential zlib1g-dev
 ```
 
 Then install the ruby packages:
 
-```
+```bash
 bundle config set --local path vendor/bundle
 bundle install
 ```
@@ -36,7 +36,7 @@ bundle install
 
 To build and serve the site locally, in order to test changes before pushing/merging, run this:
 
-```
+```bash
 bundle exec jekyll serve --livereload
 ```
 

@@ -1,17 +1,18 @@
 # Setup
-title:            "Guava's Glorious Game Gam"
-tagline:          'Guava-flavoured game jam'
-description:      'A Game Jam for my friends and I; who all have full-time jobs and busy social lives'
-url:              https://jcoffa.github.io
-baseurl:          '/gamegam'
-paginate:         5
+title: "Guava's Glorious Game Gam"
+tagline: 'Guava-flavoured game jam'
+description: 'A Game Jam for my friends and I; who all have full-time jobs and busy social lives'
+url: https://jcoffa.github.io
+baseurl: '/gamegam'
+paginate: 10
+timezone: America/Toronto
 
 # About and contact
 author:
-  name:           'Joseph Coffa'
-  url:            https://github.com/jcoffa
+  name: 'Joseph Coffa'
+  url: https://github.com/jcoffa
 github:
-  repo:           'https://github.com/jcoffa/gamegam'
+  repo: 'https://github.com/jcoffa/gamegam'
 
 # Gems
 plugins:
@@ -19,4 +20,7 @@ plugins:
   - jekyll-gist
 
 # Custom vars
-version:          0.2.0
+version: 0.3.0
+
+# vim: et sw=2 sts=2
+
