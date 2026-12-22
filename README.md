@@ -1,6 +1,6 @@
 # Guava's Glorious Game Gam
 
-Site for my Guava-flavoured Game Jam that I host for my friends.
+Site for my Guava-flavoured Game Jam of Glorious proportions that I host for my friends.
 
 A Game Gam is *slightly* different than a normal Game Jam that you may have heard of before. Game Gams are super
 friendly, forgiving, accessible, and have no winners, prizes, or rankings of any kind. Most importantly, they have far
@@ -9,9 +9,15 @@ own personal lives and jobs that they do not wish to put on hold for the duratio
 
 ## Local Development
 
-The site is built with [Hyde](https://github.com/poole/hyde) (v3 branch) and [GitHub Pages](https://docs.github.com/en/pages).
+The site is built with [Jekyll](https://jekyllrb.com/)
+using the [Hyde](https://github.com/poole/hyde) theme ([the updated v3 branch](https://github.com/poole/hyde/tree/v3))
+and deployed via [GitHub Pages](https://docs.github.com/en/pages).
 
 ### Install Required Software
+
+> [!NOTE]
+> Only needed for local development; GitHub Pages automatically handles all required software for the deploy whenever
+> the default remote branch receives a new commit.
 
 On Arch Linux:
 
@@ -34,9 +40,8 @@ bundle install
 
 ### Serving Locally
 
-To build and serve the site locally, in order to test changes before pushing/merging, run this:
+To build and serve the site locally, in order to test changes before pushing/merging, simply run the `serve.sh` script.
 
-```bash
-bundle exec jekyll serve --livereload
-```
+Note that this is pre-configured to show drafts so that you can preview your draft posts before publishing them.
+Remember to move a draft out of `_drafts` and into `_posts` once it's ready to hit production.
 
